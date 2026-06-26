@@ -45,7 +45,7 @@ const PROJECTS = [
 
 
 const OWNER = {
-  name: "Hemanth",
+  name: "HemanSaga",
   tagline: "Building beautiful structural and digital horizons",
   bio: "Structural Engineer exploring front-end architecture and dynamic visual setups.",
   email: "i.hemanth047@gmail.com",
